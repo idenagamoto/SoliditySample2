@@ -5,3 +5,6 @@ accounts
 # dump the accounts addresses
 dump accounts
 
+assert accounts
+assert accounts.length
+
